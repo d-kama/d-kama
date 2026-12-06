@@ -14,7 +14,7 @@
 
 <p data-importer="text" align="left">奈良県在住のソフトウェアエンジニアです<br><br>- 🔭 音声 × AI のプロダクトを開発する事業会社で、テナント管理基盤と課金基盤の設計・開発・運用をしています<br>- 📚 DDD / Hexagonal Architecture / Clean Architecture などのソフトウェアアーキテクチャと、AI エージェントを使った開発を勉強中です<br>- ⚡ 休日は AtCoder でアルゴリズムの問題を解くなど、 自己研鑽に励んでいます</p>
 
-###
+---
 
 <h3 data-importer="text" align="left">🛠 Language and tools</h3>
 
@@ -58,7 +58,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
 </div>
 
-###
+---
 
 <h3 align="left">🏅 Badges &amp; Certifications</h3>
 
@@ -100,7 +100,7 @@
   <a href="https://credentials.databricks.com/5d81ff05-ee48-4b35-bda6-e9f4e32e5f2d#acc.2XK0UPGD"><img src="assets/badges/dbx-data-engineer-associate.png" width="80" alt="Databricks Certified Data Engineer Associate" /></a>
 </p>
 
-###
+---
 
 <h3 data-importer="text" align="left">🔥   My Stats :</h3>
 
@@ -112,7 +112,7 @@
   <img src="https://streak-stats.demolab.com?user=d-kama&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
-###
+---
 
 <h3 data-importer="text" align="left">📫 Contact :</h3>
 
