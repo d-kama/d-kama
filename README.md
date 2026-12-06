@@ -1,5 +1,6 @@
 <div data-importer="profile-views" align="left">
   <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=d-kama.d-kama&"  />
+  <a href="https://atcoder.jp/users/dkama" target="_blank"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fatcoder-badges.vercel.app%2Fapi%2Fatcoder%2Fjson%2Fdkama" alt="AtCoder rating"  /></a>
 </div>
 
 ###
@@ -12,7 +13,7 @@
 
 ###
 
-<p data-importer="text" align="left">奈良県在住のソフトウェアエンジニアです<br><br>- 🔭 音声 × AI のプロダクトを開発する事業会社で、テナント管理基盤と課金基盤の設計・開発・運用をしています<br>- 📚 DDD / Hexagonal Architecture / Clean Architecture などのソフトウェアアーキテクチャと、AI エージェントを使った開発を勉強中です<br>- ⚡ 休日は AtCoder でアルゴリズムの問題を解くなど、 自己研鑽に励んでいます</p>
+<p data-importer="text" align="left">奈良県在住のソフトウェアエンジニア。<b>バックエンド開発と AWS</b> を得意としています<br><br>- 🔭 音声 × AI のプロダクトを開発する事業会社で、テナント管理基盤と課金基盤の設計・開発・運用をしています<br>- ☁️ AWS 認定 12 資格を保有（ネットワーク・セキュリティ・データ・ML など幅広い領域）<br>- 📚 DDD / Hexagonal Architecture / Clean Architecture などのソフトウェアアーキテクチャと、AI エージェントを使った開発を勉強中です<br>- ⚡ 休日は AtCoder でアルゴリズムの問題を解くなど、 自己研鑽に励んでいます</p>
 
 ---
 
